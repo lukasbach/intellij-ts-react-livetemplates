@@ -1,6 +1,6 @@
 plugins {
   id 'java'
-  id 'org.jetbrains.intellij' version '1.15.0'
+  id 'org.jetbrains.intellij' version '1.17.4'
 }
 
 group 'com.lukasbach.intellij'
@@ -23,11 +23,13 @@ buildSearchableOptions {
 patchPluginXml {
   version = project.version
   sinceBuild = '202'
-  untilBuild = '252.*' // https://plugins.jetbrains.com/docs/intellij/build-number-ranges.html#intellij-platform-based-products-of-recent-ide-versions
-  changeNotes.set("<em>v1.0.1</em>")
-  // changeNotes """
-  //   <em>v1.0.0</em><br />
-  //   Initial Release"""
+  untilBuild = '263.*' // https://plugins.jetbrains.com/docs/intellij/build-number-ranges.html#intellij-platform-based-products-of-recent-ide-versions
+  changeNotes.set("""
+    <em>v1.0.12</em><br />
+    - Extended IDE compatibility to version 2026.3 (build 263.*)<br />
+    - Updated Gradle IntelliJ Plugin to 1.17.4<br />
+    - Updated Gradle wrapper to 8.5 for better Java 21 support
+  """)
 }
 
 publishPlugin {
